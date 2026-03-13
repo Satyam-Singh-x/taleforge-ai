@@ -38,7 +38,7 @@ Image Descriptions:
     response = llm.invoke(prompt)
 
     try:
-        structured_scenes = json.loads(response.content)
+        structured_scenes = json.loads(response.content.strip())
 
     except Exception:
 
